@@ -16,6 +16,11 @@ Step-by-step, zero-dependency Python test suite for the [Octo API](https://octo.
 │   ├── services-and-capabilities.md
 │   ├── gaps-and-missing.md
 │   └── recommendations.md
+├── 01_voice_assistant/mvp.py         # MVP: AI Voice & Phone Assistant
+├── 02_support_copilot/mvp.py         # MVP: Customer Support & Triage Copilot
+├── 03_saas_churn_health/mvp.py       # MVP: SaaS Retention & Account Health
+├── 04_crm_enrichment/mvp.py          # MVP: Sales & CRM Memory / Enrichment
+├── 05_onboarding_docs/mvp.py         # MVP: Document-Backed Onboarding
 └── steps/
     ├── step_01_health_settings.py    # Health, plan, usage, billing, settings, activity
     ├── step_02_schemas_derivations.py# Signal schema suggest/create/patch/versions & derivations
